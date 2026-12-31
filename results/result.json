@@ -1,0 +1,17 @@
+{
+ "name": "rob4_vag",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4598,
+ "chance": 0.8008,
+ "first10_loss": 1.09214,
+ "last10_loss": 0.26151,
+ "gpu_h": 0.266,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 15:58",
+ "notes": "VAG (Lang et al. 2026): video transformer and 1D U-Net for the actions denoised in step, the action branch reads the adaptively pooled video features; open loop, normalised actions; with the images of other frames 0.9531 (information); 17.3 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
